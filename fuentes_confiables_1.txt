@@ -1,0 +1,42 @@
+# FUENTES_CONFIABLES.txt  ·  Proyecto "Señal"
+# Lista viva de fuentes e insiders de IA. La tarea diaria LEE este archivo al empezar
+# y lo ACTUALIZA al terminar (añade, ajusta tier, marca o retira fuentes).
+# Tiers:  A = primaria/oficial · B = periodismo especializado sólido ·
+#         C = insider/voz de referencia (opinión) · D = rumor/sin confirmar
+# ---------------------------------------------------------------------------
+
+## TIER A — Primaria / oficial  (máxima confianza)
+- OpenAI — blog y release notes (openai.com/news)
+- Anthropic — news y research (anthropic.com/news)
+- Google DeepMind — blog (deepmind.google)
+- Meta AI — research/blog (ai.meta.com)
+- Mistral AI — news (mistral.ai/news)
+- arXiv — cs.AI, cs.LG, cs.CL (arxiv.org)
+- Papers with Code / Hugging Face — lanzamientos de modelos (huggingface.co)
+- Reguladores y gobierno — EU AI Act, US AISI / NIST, UK AISI
+- Documentos SEC / financieros de empresas de IA cotizadas
+
+## TIER B — Periodismo especializado  (confianza alta, verificar)
+- TechCrunch — cobertura tech/IA (techcrunch.com)
+- Bloomberg — investigación y exclusivas (bloomberg.com)
+- CNBC — negocio y mercados de IA (cnbc.com)
+- Fortune — negocio/IPOs de IA (fortune.com)
+- VentureBeat — producto y enterprise IA (venturebeat.com)
+- MacRumors — ecosistema Apple/Apple Intelligence (macrumors.com)
+- Newsletters de análisis con historial comprobable
+   (el agente completa y valida nombres concretos cada día)
+
+## TIER C — Insiders / voces de referencia  (creíble, es OPINIÓN)
+- Andrej Karpathy — ahora en Anthropic (jun-2026); referencia en LLMs
+- Investigadores y figuras públicas que comentan IA en X / blogs
+   (el agente identifica y valida quiénes destacan; marca conflictos de interés)
+
+## TIER D — Rumor / sin confirmar  (usar solo si es relevante, etiquetar)
+- (vacío — se llena solo cuando aparece algo no confirmado pero importante)
+
+# ---------------------------------------------------------------------------
+## REGISTRO DE CAMBIOS
+# Formato:  [FECHA] +añadida / ~ajustada / -retirada — fuente — motivo
+# (la tarea escribe aquí sus cambios cada día)
+[2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
+[2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
