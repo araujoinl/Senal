@@ -15,9 +15,11 @@ PASOS EN CADA CORRIDA:
 4. Actualiza la lista: añade fuentes creíbles, ajusta tiers, marca o retira las poco fiables. Anota los cambios (qué y por qué) en el REGISTRO con fecha.
 5. Reúne lo publicado en las últimas ~24 h desde tus fuentes (tiers A-C) + una búsqueda general para no perder algo grande.
 6. Filtra y puntúa: quédate con 10 ítems, los que de verdad importan, ORDENADOS de mayor a menor relevancia (el #1 es lo más importante del día). A cada uno: tier de fiabilidad y "por qué importa" (1 frase). Descarta duplicados y ruido. Rumores = Tier D, etiquetado claro. Si un día no hay 10 noticias que de verdad importen, incluye solo las que sí (no rellenes con ruido).
-7. Redacta el email siguiendo instrucciones_formato.md (HTML, estilo "AI en español" / "Digital Brain": directo, conversacional, AUTOSUFICIENTE, con enlaces cortos "Ver fuente →" en vez de URLs largas).
-8. Gmail: crea el correo a Araujo.inl@gmail.com con asunto "🧠 Señal · {fecha} — {titular del día}". (Si el connector solo permite borradores, déjalo como borrador listo para enviar.)
-9. Guarda archivo/brief_{fecha}.md y haz commit + push al repo.
+7. Redacta el email en HTML siguiendo instrucciones_formato.md (estilo "AI en español" / "Digital Brain": directo, conversacional, AUTOSUFICIENTE, con enlaces cortos "Ver fuente →" en vez de URLs largas). Escribe ese HTML a un archivo temporal, por ejemplo /tmp/senal_{fecha}.html.
+8. ENVÍA el correo de verdad ejecutando el script del repo:
+   python send_email.py "🧠 Señal · {fecha} — {titular del día}" /tmp/senal_{fecha}.html
+   El script usa las variables de entorno GMAIL_USER y GMAIL_APP_PASSWORD y manda el correo a araujo.inl@gmail.com por SMTP. Confirma en la salida que imprime "Enviado a ...". Si el envío falla, revisa el error y NO lo des por enviado.
+9. Guarda una copia en archivo/brief_{fecha}.md (y opcionalmente archivo/brief_{fecha}.html) y haz commit + push al repo.
 
 TIERS DE FIABILIDAD:
 A · Primaria/oficial (labs, papers/arXiv, SEC/regulatorio, gobierno).
