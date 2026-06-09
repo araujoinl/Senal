@@ -7,7 +7,7 @@ Principio: directo, conversacional y **autosuficiente** — el lector entiende t
 - Email en **HTML** (para enlaces cortos y lectura limpia). Máx. ~450 palabras.
 - **Asunto:** emoji + titular potente del día.
 - **Primera línea "Lo más importante hoy":** 2-3 frases con lo único imperdible, ya explicado.
-- Luego **5-8 ítems**, cada uno con:
+- Luego **10 ítems**, **ordenados de mayor a menor relevancia** (el #1 = lo más importante del día). Si no hay 10 que de verdad importen, incluye solo los que sí. Cada uno con:
   - Titular en negrita (puede llevar emoji).
   - 2-3 frases que cuentan **QUÉ pasó** y **POR QUÉ importa**, con lo esencial dentro (nada de "ábrelo para enterarte").
   - Etiqueta corta de fiabilidad: 🟢 Tier A / 🟡 Tier B / 🟠 Tier C / 🔴 Tier D + 2-3 palabras de fuente.
@@ -23,6 +23,6 @@ Principio: directo, conversacional y **autosuficiente** — el lector entiende t
 > Inspirado en "AI en español" y "Digital Brain": directo, conversacional y autosuficiente — se entiende SIN abrir ningún link.
 > - Asunto: emoji + titular potente del día.
 > - Primera línea "Lo más importante hoy": 2-3 frases con lo imperdible, ya explicado.
-> - 5-8 ítems. Cada uno: titular en negrita (con emoji) + 2-3 frases con QUÉ pasó y POR QUÉ importa (lo esencial dentro) + etiqueta corta de fiabilidad (🟢A/🟡B/🟠C/🔴D + fuente) + enlace corto "Ver fuente →" (NUNCA la URL larga visible).
+> - 10 ítems ordenados de mayor a menor relevancia (#1 = lo más importante). Cada uno: titular en negrita (con emoji) + 2-3 frases con QUÉ pasó y POR QUÉ importa (lo esencial dentro) + etiqueta corta de fiabilidad (🟢A/🟡B/🟠C/🔴D + fuente) + enlace corto "Ver fuente →" (NUNCA la URL larga visible). Si no hay 10 que importen, incluye solo los que sí.
 > - Cierra con "Cambios en fuentes hoy: ..." si hubo.
 > - Enviar directamente por Gmail (no dejar en borrador) a Araujo.inl@gmail.com.
