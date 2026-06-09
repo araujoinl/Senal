@@ -1,19 +1,23 @@
 #!/usr/bin/env python3
-"""Envía el briefing de Señal por Gmail SMTP.
+"""Envía el briefing de Señal usando la API HTTPS de Resend.
 
 Uso:
     python send_email.py "<asunto>" <ruta_html> [destinatario]
 
-Requiere dos variables de entorno (configuradas en el environment de la routine):
-    GMAIL_USER          -> tu correo Gmail (ej. araujo.inl@gmail.com)
-    GMAIL_APP_PASSWORD  -> contraseña de aplicación de Gmail (NO tu contraseña normal)
+Variables de entorno (configuradas en el environment de la routine):
+    RESEND_API_KEY  -> tu API key de resend.com (obligatoria)
+    MAIL_FROM       -> remitente (opcional; por defecto "Señal <onboarding@resend.dev>")
+    MAIL_TO         -> destinatario por defecto (opcional; por defecto araujo.inl@gmail.com)
+
+Nota: con la cuenta gratuita de Resend sin dominio propio, el remitente
+onboarding@resend.dev solo puede enviar a la dirección con la que te registraste.
+Regístrate en Resend con araujo.inl@gmail.com para que el envío a ti mismo funcione.
 """
 import os
-import ssl
 import sys
-import smtplib
-from email.mime.multipart import MIMEMultipart
-from email.mime.text import MIMEText
+import json
+import urllib.request
+import urllib.error
 
 
 def main():
@@ -23,31 +27,45 @@ def main():
 
     subject = sys.argv[1]
     html_path = sys.argv[2]
-    to_addr = sys.argv[3] if len(sys.argv) > 3 else "araujo.inl@gmail.com"
+    to_addr = sys.argv[3] if len(sys.argv) > 3 else os.environ.get("MAIL_TO", "araujo.inl@gmail.com")
 
-    user = os.environ.get("GMAIL_USER")
-    password = os.environ.get("GMAIL_APP_PASSWORD")
-    if not user or not password:
-        print("ERROR: faltan las variables de entorno GMAIL_USER y/o GMAIL_APP_PASSWORD.")
+    api_key = os.environ.get("RESEND_API_KEY")
+    if not api_key:
+        print("ERROR: falta la variable de entorno RESEND_API_KEY.")
         sys.exit(1)
+    sender = os.environ.get("MAIL_FROM", "Señal <onboarding@resend.dev>")
 
     with open(html_path, "r", encoding="utf-8") as f:
         html = f.read()
 
-    msg = MIMEMultipart("alternative")
-    msg["Subject"] = subject
-    msg["From"] = user
-    msg["To"] = to_addr
-    msg.attach(MIMEText("Abre este correo en una vista compatible con HTML.", "plain", "utf-8"))
-    msg.attach(MIMEText(html, "html", "utf-8"))
+    payload = json.dumps({
+        "from": sender,
+        "to": [to_addr],
+        "subject": subject,
+        "html": html,
+    }).encode("utf-8")
 
-    context = ssl.create_default_context()
-    with smtplib.SMTP("smtp.gmail.com", 587) as server:
-        server.starttls(context=context)
-        server.login(user, password)
-        server.sendmail(user, [to_addr], msg.as_string())
+    req = urllib.request.Request(
+        "https://api.resend.com/emails",
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {api_key}",
+            "Content-Type": "application/json",
+        },
+        method="POST",
+    )
 
-    print(f"Enviado a {to_addr}: {subject}")
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            body = resp.read().decode("utf-8")
+            print(f"Enviado a {to_addr}: {subject}")
+            print("Respuesta Resend:", body)
+    except urllib.error.HTTPError as e:
+        print("ERROR HTTP de Resend:", e.code, e.read().decode("utf-8"))
+        sys.exit(1)
+    except Exception as e:
+        print("ERROR enviando:", repr(e))
+        sys.exit(1)
 
 
 if __name__ == "__main__":

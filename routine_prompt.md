@@ -18,7 +18,7 @@ PASOS EN CADA CORRIDA:
 7. Redacta el email en HTML siguiendo instrucciones_formato.md (estilo "AI en español" / "Digital Brain": directo, conversacional, AUTOSUFICIENTE, con enlaces cortos "Ver fuente →" en vez de URLs largas). Escribe ese HTML a un archivo temporal, por ejemplo /tmp/senal_{fecha}.html.
 8. ENVÍA el correo de verdad ejecutando el script del repo:
    python send_email.py "🧠 Señal · {fecha} — {titular del día}" /tmp/senal_{fecha}.html
-   El script usa las variables de entorno GMAIL_USER y GMAIL_APP_PASSWORD y manda el correo a araujo.inl@gmail.com por SMTP. Confirma en la salida que imprime "Enviado a ...". Si el envío falla, revisa el error y NO lo des por enviado.
+   El script usa la API HTTPS de Resend (variable de entorno RESEND_API_KEY) y manda el correo a araujo.inl@gmail.com. Confirma en la salida que imprime "Enviado a ...". Si el envío falla, revisa el error y NO lo des por enviado.
 9. Guarda una copia en archivo/brief_{fecha}.md (y opcionalmente archivo/brief_{fecha}.html) y haz commit + push al repo.
 
 TIERS DE FIABILIDAD:
