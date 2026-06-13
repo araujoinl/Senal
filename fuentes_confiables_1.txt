@@ -23,6 +23,9 @@
 - Fortune — negocio/IPOs de IA (fortune.com)
 - VentureBeat — producto y enterprise IA (venturebeat.com)
 - MacRumors — ecosistema Apple/Apple Intelligence (macrumors.com)
+- Practical Ecommerce — herramientas y tendencias e-commerce (practicalecommerce.com)
+- MartechSeries — marketing tech, herramientas martech (martechseries.com)
+- MarkTechPost — investigación y técnica de IA, papers y releases (marktechpost.com)
 - Newsletters de análisis con historial comprobable
    (el agente completa y valida nombres concretos cada día)
 
@@ -40,3 +43,6 @@
 # (la tarea escribe aquí sus cambios cada día)
 [2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
+[2026-06-13] +Practical Ecommerce (Tier B) — tracker semanal de herramientas e-commerce, cobertura consistente y verificable.
+[2026-06-13] +MartechSeries (Tier B) — cobertura de herramientas martech y AI marketing, usado hoy para Attentive y Selltonomy.
+[2026-06-13] +MarkTechPost (Tier B) — cobertura técnica de releases de modelos y papers de IA; verificable contra fuentes primarias.
