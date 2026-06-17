@@ -23,6 +23,8 @@
 - Fortune — negocio/IPOs de IA (fortune.com)
 - VentureBeat — producto y enterprise IA (venturebeat.com)
 - MacRumors — ecosistema Apple/Apple Intelligence (macrumors.com)
+- Washington Post — tecnología y política de IA (washingtonpost.com)
+- NBC News Tech — cobertura tech generalista sólida (nbcnews.com/tech)
 - Newsletters de análisis con historial comprobable
    (el agente completa y valida nombres concretos cada día)
 
@@ -40,3 +42,5 @@
 # (la tarea escribe aquí sus cambios cada día)
 [2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
+[2026-06-17] +Washington Post (Tier B) — cobertura sólida y multi-perspectiva del caso Anthropic/gobierno EE.UU. (ban de Fable 5 / Mythos 5).
+[2026-06-17] +NBC News Tech (Tier B) — cobertura confirmada del mismo caso; outlet establecido con historial comprobable.
