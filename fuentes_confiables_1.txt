@@ -23,6 +23,7 @@
 - Fortune — negocio/IPOs de IA (fortune.com)
 - VentureBeat — producto y enterprise IA (venturebeat.com)
 - MacRumors — ecosistema Apple/Apple Intelligence (macrumors.com)
+- The Information — exclusivas de producto IA (theinformation.com); primera en reportar lanzamiento Claude Mythos/Fable
 - Newsletters de análisis con historial comprobable
    (el agente completa y valida nombres concretos cada día)
 
@@ -32,7 +33,7 @@
    (el agente identifica y valida quiénes destacan; marca conflictos de interés)
 
 ## TIER D — Rumor / sin confirmar  (usar solo si es relevante, etiquetar)
-- (vacío — se llena solo cuando aparece algo no confirmado pero importante)
+- GPT-5.6 (OpenAI) — rumoreado para junio 2026 con 1.5M contexto y mejoras agénticas; sin anuncio oficial a 2026-06-09
 
 # ---------------------------------------------------------------------------
 ## REGISTRO DE CAMBIOS
@@ -40,3 +41,5 @@
 # (la tarea escribe aquí sus cambios cada día)
 [2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
+[2026-06-09] +The Information (Tier B) — confirmada con primera exclusiva sobre lanzamiento Claude Mythos/Fable; historial de exclusivas de producto fiables.
+[2026-06-09] +GPT-5.6 (Tier D) — rumor sin confirmar de lanzamiento OpenAI en jun-2026; vigilancia activa.
