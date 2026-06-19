@@ -31,6 +31,11 @@
 - Investigadores y figuras públicas que comentan IA en X / blogs
    (el agente identifica y valida quiénes destacan; marca conflictos de interés)
 
+## TIER B (adicionales validados)
+- NBC News — cobertura tecnología/seguridad nacional (nbcnews.com)
+- Bloomberg (confirmado) — datos de mercado e infraestructura (bloomberg.com)
+- releasebot.io — tracking de changelogs y release notes de empresas de IA
+
 ## TIER D — Rumor / sin confirmar  (usar solo si es relevante, etiquetar)
 - (vacío — se llena solo cuando aparece algo no confirmado pero importante)
 
@@ -40,3 +45,6 @@
 # (la tarea escribe aquí sus cambios cada día)
 [2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
+[2026-06-19] +NBC News (Tier B) — cobertura tech/seguridad validada en el caso Fable 5 shutdown.
+[2026-06-19] +releasebot.io (Tier B) — tracking de release notes de xAI, GitHub y otros labs; útil para actualizaciones de modelos.
+[2026-06-19] Bloomberg confirmado como Tier B independiente (ya referenciado antes como fuente de Bloomberg vía intermediarios; ahora con cobertura directa China AI plan).
