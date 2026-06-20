@@ -23,6 +23,7 @@
 - Fortune — negocio/IPOs de IA (fortune.com)
 - VentureBeat — producto y enterprise IA (venturebeat.com)
 - MacRumors — ecosistema Apple/Apple Intelligence (macrumors.com)
+- Tom's Hardware — hardware e infraestructura IA (tomshardware.com)
 - Newsletters de análisis con historial comprobable
    (el agente completa y valida nombres concretos cada día)
 
@@ -40,3 +41,4 @@
 # (la tarea escribe aquí sus cambios cada día)
 [2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
+[2026-06-20] +Tom's Hardware (Tier B) — cobertura sólida de hardware/infraestructura IA; fuente primaria en historia SK Telecom/Anthropic hoy.
