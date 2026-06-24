@@ -23,6 +23,8 @@
 - Fortune — negocio/IPOs de IA (fortune.com)
 - VentureBeat — producto y enterprise IA (venturebeat.com)
 - MacRumors — ecosistema Apple/Apple Intelligence (macrumors.com)
+- Build Fast with AI — agregación diaria de noticias IA (buildfastwithai.com; verificar con primarias)
+- Tech Startups — cobertura daily tech/IA (techstartups.com)
 - Newsletters de análisis con historial comprobable
    (el agente completa y valida nombres concretos cada día)
 
@@ -40,3 +42,4 @@
 # (la tarea escribe aquí sus cambios cada día)
 [2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
+[2026-06-24] ~Build Fast with AI (buildfastwithai.com) — validado como agregador diario de noticias IA, cobertura coherente y citada; añadido como Tier B secundario (periodismo especializado/agregación, verificar con primarias cuando sea posible). Sin retiros hoy.
