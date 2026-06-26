@@ -13,8 +13,9 @@
 - Mistral AI — news (mistral.ai/news)
 - arXiv — cs.AI, cs.LG, cs.CL (arxiv.org)
 - Papers with Code / Hugging Face — lanzamientos de modelos (huggingface.co)
-- Reguladores y gobierno — EU AI Act, US AISI / NIST, UK AISI
+- Reguladores y gobierno — EU AI Act, US AISI / NIST, UK AISI, Casa Blanca (whitehouse.gov)
 - Documentos SEC / financieros de empresas de IA cotizadas
+- Getty Images Newsroom — comunicados de acuerdos de licencias (newsroom.gettyimages.com)
 
 ## TIER B — Periodismo especializado  (confianza alta, verificar)
 - TechCrunch — cobertura tech/IA (techcrunch.com)
@@ -40,3 +41,5 @@
 # (la tarea escribe aquí sus cambios cada día)
 [2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
+[2026-06-26] +Getty Images Newsroom (Tier A) — comunicados verificables de acuerdos de licencias de IA.
+[2026-06-26] ~"Reguladores y gobierno" Tier A — añadida mención explícita de whitehouse.gov como fuente primaria de directivas presidenciales en IA.
