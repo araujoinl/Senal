@@ -11,9 +11,10 @@
 - Google DeepMind — blog (deepmind.google)
 - Meta AI — research/blog (ai.meta.com)
 - Mistral AI — news (mistral.ai/news)
+- Amazon Ads / Amazon blog — anuncios oficiales de producto publicitario y comercio (advertising.amazon.com, aboutamazon.com)
 - arXiv — cs.AI, cs.LG, cs.CL (arxiv.org)
 - Papers with Code / Hugging Face — lanzamientos de modelos (huggingface.co)
-- Reguladores y gobierno — EU AI Act, US AISI / NIST, UK AISI
+- Reguladores y gobierno — EU AI Act, US AISI / NIST, UK AISI, legislaturas estatales de EEUU
 - Documentos SEC / financieros de empresas de IA cotizadas
 
 ## TIER B — Periodismo especializado  (confianza alta, verificar)
@@ -23,6 +24,7 @@
 - Fortune — negocio/IPOs de IA (fortune.com)
 - VentureBeat — producto y enterprise IA (venturebeat.com)
 - MacRumors — ecosistema Apple/Apple Intelligence (macrumors.com)
+- Search Engine Land — búsqueda, publicidad digital y comercio conversacional (searchengineland.com)
 - Newsletters de análisis con historial comprobable
    (el agente completa y valida nombres concretos cada día)
 
@@ -40,3 +42,6 @@
 # (la tarea escribe aquí sus cambios cada día)
 [2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
+[2026-06-27] +Amazon Ads blog (Tier A) — anuncios oficiales de producto publicitario y comercio conversacional (Alexa+ Agentic Ads).
+[2026-06-27] +legislaturas estatales de EEUU (Tier A) — amplía cobertura regulatoria a nivel estatal (Colorado AI Act y similares).
+[2026-06-27] +Search Engine Land (Tier B) — cobertura sólida de búsqueda, publicidad digital y comercio conversacional.
