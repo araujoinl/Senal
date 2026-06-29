@@ -40,3 +40,4 @@
 # (la tarea escribe aquí sus cambios cada día)
 [2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
+[2026-06-29] Sin cambios en fuentes. Nota: Noam Shazeer (Tier C potencial) se incorpora a OpenAI; John Jumper (Nobel laureate) llega a Anthropic — a vigilar como voces de referencia futuras.
