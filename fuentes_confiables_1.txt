@@ -23,6 +23,9 @@
 - Fortune — negocio/IPOs de IA (fortune.com)
 - VentureBeat — producto y enterprise IA (venturebeat.com)
 - MacRumors — ecosistema Apple/Apple Intelligence (macrumors.com)
+- NPR — cobertura sólida de regulación gubernamental y política de IA (npr.org)
+- CyberScoop — referencia en ciberseguridad y política de IA (cyberscoop.com)
+- Forbes — tecnología, empresa y análisis de IA (forbes.com)
 - Newsletters de análisis con historial comprobable
    (el agente completa y valida nombres concretos cada día)
 
@@ -40,3 +43,6 @@
 # (la tarea escribe aquí sus cambios cada día)
 [2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
+[2026-06-30] +NPR (Tier B) — cobertura sólida de restricciones gubernamentales sobre modelos de IA; usado en edición de hoy.
+[2026-06-30] +CyberScoop (Tier B) — referencia en ciberseguridad y política de IA agentica; cobertura de guía CISA/Five Eyes.
+[2026-06-30] +Forbes (Tier B) — análisis y exclusivas sobre Anthropic/Alibaba y modelos restringidos; validado con múltiples artículos.
