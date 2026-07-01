@@ -16,6 +16,11 @@
 - Reguladores y gobierno — EU AI Act, US AISI / NIST, UK AISI
 - Documentos SEC / financieros de empresas de IA cotizadas
 
+## TIER A — Primaria / oficial  (añadido)
+- Cursor — blog oficial de producto (cursor.com/blog)
+- Salesforce — newsroom oficial (salesforce.com/news)
+- GitHub — blog oficial (github.blog)
+
 ## TIER B — Periodismo especializado  (confianza alta, verificar)
 - TechCrunch — cobertura tech/IA (techcrunch.com)
 - Bloomberg — investigación y exclusivas (bloomberg.com)
@@ -23,6 +28,8 @@
 - Fortune — negocio/IPOs de IA (fortune.com)
 - VentureBeat — producto y enterprise IA (venturebeat.com)
 - MacRumors — ecosistema Apple/Apple Intelligence (macrumors.com)
+- TechTimes — cobertura técnica diaria, verificar cruce con foros/otras fuentes (techtimes.com)
+- Forbes (colaboradores de tecnología) — verificar autor y cruzar fuente (forbes.com)
 - Newsletters de análisis con historial comprobable
    (el agente completa y valida nombres concretos cada día)
 
@@ -40,3 +47,4 @@
 # (la tarea escribe aquí sus cambios cada día)
 [2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
+[2026-07-01] +Cursor blog, +Salesforce Newsroom, +GitHub Blog (Tier A) — fuentes primarias de producto usadas hoy (Cursor iOS, Agentforce Commerce, Copilot billing). +TechTimes, +Forbes (Tier B) — cobertura técnica confirmada y cruzada con otras fuentes el día de hoy. Sin retiros.
