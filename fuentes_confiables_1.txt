@@ -17,6 +17,12 @@
 - Papers with Code / Hugging Face — lanzamientos de modelos (huggingface.co)
 - Reguladores y gobierno — EU AI Act, US AISI / NIST, UK AISI
 - Documentos SEC / financieros de empresas de IA cotizadas
+- BLS — datos oficiales de empleo de EE.UU. (bls.gov)
+- ONU — Panel Científico Internacional Independiente sobre IA (un.org)
+- Claude — blog de producto (claude.com/blog), distinto de anthropic.com/news
+- Cognition / Devin — anuncios propios de producto (devin.ai, cognition.com)
+- GitHub — blog/changelog oficial de producto (github.blog)
+- Businesswire — comunicados oficiales de empresas (businesswire.com)
 
 ## TIER B — Periodismo especializado  (confianza alta, verificar)
 - TechCrunch — cobertura tech/IA (techcrunch.com)
@@ -28,6 +34,7 @@
 - Newsletters de análisis con historial comprobable
    (el agente completa y valida nombres concretos cada día)
 - The Neuron — resumen diario de IA, útil para barrido rápido (theneuron.ai)
+- Product Hunt — para detectar herramientas/agentes de IA nuevos apenas lanzados (útil solo para la sección de Herramientas, no para noticias)
 
 ## TIER C — Insiders / voces de referencia  (creíble, es OPINIÓN)
 - Andrej Karpathy — ahora en Anthropic (jun-2026); referencia en LLMs
@@ -44,3 +51,4 @@
 [2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
 [2026-07-02] +xAI, +Salesforce Newsroom (Tier A) — fuentes primarias de sus propios anuncios de producto (Voice Agent Builder, Agentforce Commerce). +The Neuron (Tier B) — newsletter diaria útil para barrido rápido de noticias del día. Sin retiros hoy.
+[2026-07-03] +BLS, +ONU/Panel Científico Internacional sobre IA, +claude.com/blog, +Cognition/Devin, +GitHub Blog, +Businesswire (Tier A) — fuentes primarias/oficiales usadas hoy (informe de empleo, informe de gobernanza de IA, anuncios propios de producto). +Product Hunt (Tier B) — solo para descubrir herramientas nuevas, no como fuente de noticias. Sin retiros hoy.
