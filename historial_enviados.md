@@ -25,3 +25,10 @@
 2026-07-03 | herramienta | Devin Local (Cognition) | https://devin.ai/blog/windsurf-is-now-devin-desktop/
 2026-07-03 | herramienta | GitHub Copilot Vision (GA) | https://github.blog/changelog/2026-07-01-copilot-vision-is-generally-available/
 2026-07-03 | herramienta | Retrace | https://retraceai.tech/
+2026-07-04 | noticia | Correos judiciales revelan que el pleito Anthropic-Pentágono era por armas autónomas, no por acceso | https://thenextweb.com/news/anthropic-pentagon-emails-amodei-michael-guardrails
+2026-07-04 | noticia | Anthropic cierra las lagunas que daban acceso a Claude a empresas chinas vía Singapur y VPNs | https://www.investing.com/news/stock-market-news/anthropic-targets-loopholes-used-by-chinese-firms-to-access-claude-ft-reports-4774998
+2026-07-04 | noticia | Meta pagó a contratistas para hacerse pasar por adolescentes y probar chatbots rivales con prompts de crisis | https://the-decoder.com/meta-secretly-tested-chatgpt-gemini-and-character-ai-with-thousands-of-minor-perspective-crisis-prompts/
+2026-07-04 | noticia | Crusoe negocia ronda de $3.000M que triplicaría su valoración a ~$30.000M | https://siliconangle.com/2026/07/03/ai-data-center-builder-crusoe-reportedly-raising-3b-30b-valuation/
+2026-07-04 | noticia | Meta explora montar su propio negocio de nube para vender cómputo de IA sobrante | https://techcrunch.com/2026/07/01/meta-like-spacex-looks-to-turn-excess-ai-compute-into-cash/
+2026-07-04 | herramienta | LongCat-2.0 (Meituan) | https://venturebeat.com/technology/meituan-open-sources-longcat-2-0-the-1-6t-near-frontier-agentic-coding-model-thats-been-leading-openrouter-trained-entirely-on-chinese-chips
+2026-07-04 | herramienta | Observra (Exabeam) | https://www.businesswire.com/news/home/20260701190604/en/Exabeam-Expands-Behavior-Intelligence-to-Secure-the-Agentic-Enterprise

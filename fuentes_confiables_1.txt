@@ -35,6 +35,9 @@
    (el agente completa y valida nombres concretos cada día)
 - The Neuron — resumen diario de IA, útil para barrido rápido (theneuron.ai)
 - Product Hunt — para detectar herramientas/agentes de IA nuevos apenas lanzados (útil solo para la sección de Herramientas, no para noticias)
+- The Wall Street Journal (WSJ) — investigación y exclusivas (wsj.com)
+- Financial Times (FT) — investigación y exclusivas de negocio (ft.com)
+- WIRED — investigación tech/seguridad (wired.com)
 
 ## TIER C — Insiders / voces de referencia  (creíble, es OPINIÓN)
 - Andrej Karpathy — ahora en Anthropic (jun-2026); referencia en LLMs
@@ -52,3 +55,4 @@
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
 [2026-07-02] +xAI, +Salesforce Newsroom (Tier A) — fuentes primarias de sus propios anuncios de producto (Voice Agent Builder, Agentforce Commerce). +The Neuron (Tier B) — newsletter diaria útil para barrido rápido de noticias del día. Sin retiros hoy.
 [2026-07-03] +BLS, +ONU/Panel Científico Internacional sobre IA, +claude.com/blog, +Cognition/Devin, +GitHub Blog, +Businesswire (Tier A) — fuentes primarias/oficiales usadas hoy (informe de empleo, informe de gobernanza de IA, anuncios propios de producto). +Product Hunt (Tier B) — solo para descubrir herramientas nuevas, no como fuente de noticias. Sin retiros hoy.
+[2026-07-04] +Wall Street Journal, +Financial Times, +WIRED (Tier B) — periodismo de investigación sólido usado hoy para los correos judiciales Anthropic-Pentágono, el cierre de lagunas de acceso chino a Claude y el proyecto "Cannes" de Meta. Sin retiros hoy.
