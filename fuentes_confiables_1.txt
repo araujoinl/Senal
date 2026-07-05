@@ -16,6 +16,7 @@
 - arXiv — cs.AI, cs.LG, cs.CL (arxiv.org)
 - Papers with Code / Hugging Face — lanzamientos de modelos (huggingface.co)
 - Reguladores y gobierno — EU AI Act, US AISI / NIST, UK AISI
+- ITU / AI for Good Global Commission — foro oficial ONU de gobernanza de IA (itu.int)
 - Documentos SEC / financieros de empresas de IA cotizadas
 
 ## TIER B — Periodismo especializado  (confianza alta, verificar)
@@ -44,3 +45,4 @@
 [2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
 [2026-07-02] +xAI, +Salesforce Newsroom (Tier A) — fuentes primarias de sus propios anuncios de producto (Voice Agent Builder, Agentforce Commerce). +The Neuron (Tier B) — newsletter diaria útil para barrido rápido de noticias del día. Sin retiros hoy.
+[2026-07-05] +ITU / AI for Good Global Commission (Tier A) — foro internacional oficial de gobernanza de IA, co-presidido por Kagame (Ruanda) y Benioff (Salesforce), con Anthropic/Amazon/Nvidia entre los miembros; lanzado 2 jul 2026. Sin retiros hoy.

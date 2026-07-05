@@ -16,3 +16,10 @@
 2026-07-02 | noticia | OpenAI propone dar al gobierno de EE.UU. un 5% de la empresa | https://www.cnbc.com/2026/07/02/openai-proposes-us-government-own-5percent-stake-to-address-political-blowback.html
 2026-07-02 | herramienta | Mistral OCR 4 | https://mistral.ai/news/ocr-4/
 2026-07-02 | herramienta | Stack abierto de voz a voz (Hugging Face + Cerebras) | https://huggingface.co/blog/cerebras-gemma4-voice-ai
+2026-07-05 | noticia | Salesforce lanza Agentforce Help Agent: soporte que cobra solo si resuelve | https://www.salesforce.com/news/stories/agentforce-help-agent-announcement/
+2026-07-05 | noticia | Anthropic da a los admins de Claude Enterprise control fino de gasto y de modelo | https://claude.com/blog/giving-admins-more-visibility-and-control-over-claude-usage-and-spend
+2026-07-05 | noticia | Pentágono vs. Anthropic: los emails judiciales muestran una pelea real por armas autónomas | https://www.techtimes.com/articles/319713/20260704/pentagon-blacklisted-anthropic-over-autonomous-weapons-limits-emails-reveal-very-close-talks.htm
+2026-07-05 | noticia | Anthropic cierra las rutas que usaban empresas chinas para acceder a Claude | https://www.investing.com/news/stock-market-news/anthropic-targets-loopholes-used-by-chinese-firms-to-access-claude-ft-reports-4774998
+2026-07-05 | noticia | La ONU lanza su comisión global de gobernanza de IA, con Benioff y líderes tech | https://www.itu.int/en/mediacentre/Pages/PR-2026-07-02-AI-for-Good-Global-Commission.aspx
+2026-07-05 | herramienta | Meituan LongCat-2.0 | https://venturebeat.com/technology/meituan-open-sources-longcat-2-0-the-1-6t-near-frontier-agentic-coding-model-thats-been-leading-openrouter-trained-entirely-on-chinese-chips
+2026-07-05 | herramienta | Hugging Face Transformers v5.13.0 | https://github.com/huggingface/transformers/releases/tag/v5.13.0
