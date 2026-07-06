@@ -13,6 +13,7 @@
 - Mistral AI — news (mistral.ai/news)
 - xAI — news oficiales (x.ai/news)
 - Salesforce — Newsroom, para sus propios anuncios de producto (salesforce.com/news)
+- Meta — Newsroom, para sus propios anuncios de producto (about.fb.com/news)
 - arXiv — cs.AI, cs.LG, cs.CL (arxiv.org)
 - Papers with Code / Hugging Face — lanzamientos de modelos (huggingface.co)
 - Reguladores y gobierno — EU AI Act, US AISI / NIST, UK AISI
@@ -28,6 +29,8 @@
 - Newsletters de análisis con historial comprobable
    (el agente completa y valida nombres concretos cada día)
 - The Neuron — resumen diario de IA, útil para barrido rápido (theneuron.ai)
+- The Information — periodismo tech basado en fuentes, buen historial en exclusivas (theinformation.com; suele estar tras muro de pago, solo resumir/enlazar)
+- Tom's Hardware — cobertura técnica confiable de hardware/software IA (tomshardware.com)
 
 ## TIER C — Insiders / voces de referencia  (creíble, es OPINIÓN)
 - Andrej Karpathy — ahora en Anthropic (jun-2026); referencia en LLMs
@@ -44,3 +47,4 @@
 [2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
 [2026-07-02] +xAI, +Salesforce Newsroom (Tier A) — fuentes primarias de sus propios anuncios de producto (Voice Agent Builder, Agentforce Commerce). +The Neuron (Tier B) — newsletter diaria útil para barrido rápido de noticias del día. Sin retiros hoy.
+[2026-07-06] +Meta Newsroom (Tier A) — fuente primaria de sus propios anuncios de producto (Business Agent Platform). +The Information, +Tom's Hardware (Tier B) — cobertura confirmada y multi-fuente del choque Anthropic-Alibaba por código oculto en Claude Code. Sin retiros hoy.

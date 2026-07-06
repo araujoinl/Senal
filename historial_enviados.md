@@ -16,3 +16,10 @@
 2026-07-02 | noticia | OpenAI propone dar al gobierno de EE.UU. un 5% de la empresa | https://www.cnbc.com/2026/07/02/openai-proposes-us-government-own-5percent-stake-to-address-political-blowback.html
 2026-07-02 | herramienta | Mistral OCR 4 | https://mistral.ai/news/ocr-4/
 2026-07-02 | herramienta | Stack abierto de voz a voz (Hugging Face + Cerebras) | https://huggingface.co/blog/cerebras-gemma4-voice-ai
+2026-07-06 | noticia | Alibaba prohíbe Claude Code tras descubrir código oculto que detectaba usuarios chinos | https://www.tomshardware.com/tech-industry/artificial-intelligence/alibaba-bans-anthropics-claude-code-after-an-alleged-hidden-china-detection-backdoor-is-uncovered-employees-told-to-switch-to-qoder-as-the-rift-between-the-firms-widens
+2026-07-06 | noticia | Meta activa su Business Agent Platform: WhatsApp conecta con Shopify y Zendesk | https://about.fb.com/news/2026/06/meta-business-agent/
+2026-07-06 | noticia | Tesla limita a $200/semana el gasto en IA de sus empleados (Grok exento) | https://electrek.co/2026/07/02/tesla-caps-employee-ai-spending-200-week/
+2026-07-06 | noticia | Casa Blanca cerca de acuerdo voluntario con OpenAI, Google y Anthropic para modelos frontera | https://thehill.com/policy/technology/5948098-trump-openai-ai-policy-confusion/
+2026-07-06 | noticia | Microsoft moviliza a 6.000 empleados para ayudar a clientes a adoptar IA | https://www.bloomberg.com/news/articles/2026-07-02/microsoft-mobilizes-6-000-workers-to-help-customers-adopt-ai
+2026-07-06 | herramienta | OpenWA + MCP (gateway WhatsApp autoalojado con soporte Model Context Protocol) | https://github.com/rmyndharis/OpenWA
+2026-07-06 | herramienta | Claude Code v2.1.199 | https://github.com/anthropics/claude-code/releases
