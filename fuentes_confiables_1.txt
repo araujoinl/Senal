@@ -17,6 +17,9 @@
 - Papers with Code / Hugging Face — lanzamientos de modelos (huggingface.co)
 - Reguladores y gobierno — EU AI Act, US AISI / NIST, UK AISI
 - Documentos SEC / financieros de empresas de IA cotizadas
+- ONU — declaraciones oficiales del Secretario General y organismos (un.org)
+- Sysdig — investigación primaria de amenazas/seguridad (sysdig.com/blog)
+- METR — evaluador independiente de riesgos de modelos de frontera (metr.org)
 
 ## TIER B — Periodismo especializado  (confianza alta, verificar)
 - TechCrunch — cobertura tech/IA (techcrunch.com)
@@ -28,6 +31,7 @@
 - Newsletters de análisis con historial comprobable
    (el agente completa y valida nombres concretos cada día)
 - The Neuron — resumen diario de IA, útil para barrido rápido (theneuron.ai)
+- TechTimes — cobertura técnica diaria de lanzamientos de modelos (techtimes.com)
 
 ## TIER C — Insiders / voces de referencia  (creíble, es OPINIÓN)
 - Andrej Karpathy — ahora en Anthropic (jun-2026); referencia en LLMs
@@ -44,3 +48,4 @@
 [2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
 [2026-07-02] +xAI, +Salesforce Newsroom (Tier A) — fuentes primarias de sus propios anuncios de producto (Voice Agent Builder, Agentforce Commerce). +The Neuron (Tier B) — newsletter diaria útil para barrido rápido de noticias del día. Sin retiros hoy.
+[2026-07-07] +ONU/un.org, +Sysdig, +METR (Tier A) — fuente oficial de gobernanza global de IA y fuentes primarias de investigación de seguridad/evaluación de riesgo usadas hoy (JADEPUFFER, benchmarks GPT-5.6). +TechTimes (Tier B) — cobertura diaria de lanzamientos de modelos. Sin retiros hoy.
