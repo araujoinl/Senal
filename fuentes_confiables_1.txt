@@ -11,8 +11,9 @@
 - Google DeepMind — blog (deepmind.google)
 - Meta AI — research/blog (ai.meta.com)
 - Mistral AI — news (mistral.ai/news)
-- xAI — news oficiales (x.ai/news)
+- xAI / SpaceXAI — news oficiales (x.ai/news, x.com/SpaceX tras el plegado de xAI dentro de SpaceX, jul-2026)
 - Salesforce — Newsroom, para sus propios anuncios de producto (salesforce.com/news)
+- Google Developers Blog — anuncios oficiales de producto (Firebase, Genkit, etc.) (developers.googleblog.com)
 - arXiv — cs.AI, cs.LG, cs.CL (arxiv.org)
 - Papers with Code / Hugging Face — lanzamientos de modelos (huggingface.co)
 - Reguladores y gobierno — EU AI Act, US AISI / NIST, UK AISI
@@ -44,3 +45,4 @@
 [2026-06-09] +TechCrunch, +Bloomberg, +CNBC, +Fortune, +VentureBeat, +MacRumors (Tier B) — nombres concretos validados con cobertura consistente y multi-fuente del día (WWDC, Pentágono/Claude, Codex, S-1 de Anthropic).
 [2026-06-09] +Andrej Karpathy (Tier C) — se unió a Anthropic; voz de referencia en LLMs. Sin retiros hoy.
 [2026-07-02] +xAI, +Salesforce Newsroom (Tier A) — fuentes primarias de sus propios anuncios de producto (Voice Agent Builder, Agentforce Commerce). +The Neuron (Tier B) — newsletter diaria útil para barrido rápido de noticias del día. Sin retiros hoy.
+[2026-07-08] +Google Developers Blog (Tier A) — fuente oficial para anuncios de producto de Firebase/Genkit. ~xAI → ahora opera como "SpaceXAI" tras el plegado de xAI dentro de SpaceX (6-7 jul); su cuenta oficial x.com/SpaceX cuenta como Tier A para anuncios de producto. Sin retiros hoy.
