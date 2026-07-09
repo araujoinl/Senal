@@ -16,3 +16,11 @@
 2026-07-02 | noticia | OpenAI propone dar al gobierno de EE.UU. un 5% de la empresa | https://www.cnbc.com/2026/07/02/openai-proposes-us-government-own-5percent-stake-to-address-political-blowback.html
 2026-07-02 | herramienta | Mistral OCR 4 | https://mistral.ai/news/ocr-4/
 2026-07-02 | herramienta | Stack abierto de voz a voz (Hugging Face + Cerebras) | https://huggingface.co/blog/cerebras-gemma4-voice-ai
+2026-07-09 | noticia | OpenAI amplía el acceso a GPT-5.6 (Sol, Terra, Luna) | https://community.openai.com/t/introducing-gpt-5-6-series-sol-terra-and-luna/1384931
+2026-07-09 | noticia | SpaceXAI lanza Grok 4.5, su primer modelo entrenado con Cursor | https://x.ai/news/grok-4-5
+2026-07-09 | noticia | Claude Cowork llega a móvil y web | https://claude.com/blog/cowork-web-mobile
+2026-07-09 | noticia | WhatsApp lleva Meta Business Agent a India y cambia precios desde agosto | https://www.indiatvnews.com/technology/news/whatsapp-launches-meta-business-agent-in-india-ai-assistant-to-help-businesses-automate-customer-support-2026-07-08-1047580
+2026-07-09 | noticia | Salesforce lanza su mayor actualización de Agentforce Commerce | https://www.salesforce.com/ap/news/press-releases/2026/07/06/as-ai-agents-transform-commerce-salesforce-unleashes-its-biggest-agentforce-commerce-release-yet/
+2026-07-09 | noticia | Anthropic descubre "J-Space": el rincón donde Claude piensa en silencio | https://www.anthropic.com/research/global-workspace
+2026-07-09 | herramienta | Hugging Face Transformers v5.13.0 | https://github.com/huggingface/transformers/releases/tag/v5.13.0
+2026-07-09 | herramienta | Akeneo Agentic Ziggy | https://www.prnewswire.com/news-releases/akeneo-introduces-the-first-truly-agentic-product-experience-platform-302819885.html
